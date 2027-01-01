@@ -11,6 +11,8 @@
 
 Чтобы завести аккаунт, пока нужно приглашение от того, кто уже в TOLMACH. Остальное написано в файле «НАЧНИ ОТСЮДА.txt» внутри архива, там же и условия.
 
+TOLMACH бесплатный, но продавать его, менять и выдавать за свой нельзя: [условия](LICENSE.txt).
+
 ---
 
 Rooms for friends from any country: voice, messages and translation. For Windows 10 and 11, free.
@@ -24,4 +26,4 @@ Unpack the whole archive (right-click, "Extract All") and open `TOLMACH.exe`. Wi
 
 To create an account you need an invitation from somebody who is in TOLMACH already, for now. The file "START HERE.txt" in the archive tells you the rest, the terms too.
 
-Only the finished program lies here, its source code is not public.
+TOLMACH is free, but you may not sell it, change it or pass it off as your own: [terms](LICENSE.txt). Only the finished program lies here, its source code is not public.
