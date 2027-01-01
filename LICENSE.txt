@@ -1,0 +1,40 @@
+TOLMACH: условия использования
+Copyright (c) 2026-2027 France-Isl. Все права защищены.
+
+Можно, бесплатно:
+- скачать TOLMACH, установить его на свои компьютеры и пользоваться им;
+- делиться ссылкой на официальную страницу: https://github.com/France-Isl/tolmach
+
+Нельзя без письменного разрешения владельца:
+- продавать TOLMACH, сдавать его в аренду или брать деньги за доступ к нему;
+- выкладывать его в других местах или раздавать изменённые копии;
+- выдавать TOLMACH или его части за свою работу;
+- убирать из него имя, знак TOLMACH, эти условия и сведения об авторах;
+- называть именем TOLMACH или помечать его знаком другую программу;
+- разбирать программу, чтобы сделать из неё другую, и подключать к серверу TOLMACH чужие программы.
+
+Чужие части программы остаются под своими лицензиями, они названы в Credits.txt и в папке Licences. Эти условия не отнимают прав, которые
+дают те лицензии или закон, в том числе закон об исследовании и совместимости программ.
+
+TOLMACH даётся как есть, без гарантий, насколько это разрешает закон. Кто нарушает эти условия, теряет право им пользоваться.
+
+
+TOLMACH: terms of use
+Copyright (c) 2026-2027 France-Isl. All rights reserved.
+
+You may, free of charge:
+- download TOLMACH, install it on your own computers and use it;
+- share the link to the official page: https://github.com/France-Isl/tolmach
+
+You may not, without written permission of the owner:
+- sell TOLMACH, rent it out or take money for access to it;
+- offer it for download elsewhere or hand out changed copies;
+- pass off TOLMACH or parts of it as your own work;
+- remove the name, the TOLMACH sign, these terms or the credits from it;
+- give another program the name or the sign of TOLMACH;
+- take the program apart to make another one from it, or connect other programs to the TOLMACH server.
+
+The parts made by others stay under their own licences, they are named in Credits.txt and in the folder Licences. These terms take away no
+right that those licences or the law give you, including the law on studying programs and making them work together.
+
+TOLMACH comes as it is, without warranty, as far as the law allows. Whoever breaks these terms loses the right to use it.
