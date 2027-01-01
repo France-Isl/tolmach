@@ -1,5 +1,5 @@
 TOLMACH: условия использования
-Copyright (c) 2026-2027 France-Isl. Все права защищены.
+Copyright (c) 2026-2027 Islam Akhtakhanov. Все права защищены.
 
 Можно, бесплатно:
 - скачать TOLMACH, установить его на свои компьютеры и пользоваться им;
@@ -20,7 +20,7 @@ TOLMACH даётся как есть, без гарантий, наскольк�
 
 
 TOLMACH: terms of use
-Copyright (c) 2026-2027 France-Isl. All rights reserved.
+Copyright (c) 2026-2027 Islam Akhtakhanov. All rights reserved.
 
 You may, free of charge:
 - download TOLMACH, install it on your own computers and use it;
