@@ -21,6 +21,16 @@ TOLMACH is a free voice chat for Windows with a live translator inside. Create a
 
 The translation is off until you turn it on. Until then TOLMACH is an ordinary voice chat, and friends simply hear each other.
 
+## How the translation works
+
+1. Your friend simply talks, in their own language. The voice travels encrypted through the TOLMACH server to you.
+2. Your computer recognises the words, translates them and says them in your language with a synthetic voice. Meanwhile the live voice of your friend is silent, so you never hear two voices at once.
+3. The translated words also stand under your friend's name. In the chat, a small sign shows which language a message comes from, and a click on it shows the original.
+
+<img src="img/chat-en.jpg" width="640" alt="A chat in TOLMACH: messages from French, Spanish, Russian and German, all shown in English">
+
+To turn it on, press "Translation" in the voice channel and choose your language. Everyone decides for themselves. The computer of the one who listens does the work, so a friend who needs no translation is fine with the small version.
+
 ## Which file do I need?
 
 | You want | Download | Size |
@@ -68,6 +78,16 @@ TOLMACH это бесплатный голосовой чат для Windows с�
 - **Без рекламы и слежки.** Двенадцать рамок для портрета, которые оживают, когда ты говоришь, тоже бесплатные.
 
 Пока перевод не включён, TOLMACH работает как обычный голосовой чат: друзья просто слышат друг друга.
+
+## Как работает перевод
+
+1. Друг просто говорит на своём языке. Голос идёт к тебе зашифрованным через сервер TOLMACH.
+2. Твой компьютер распознаёт слова, переводит их и произносит на твоём языке искусственным голосом. Живой голос друга в это время молчит, поэтому двух голосов сразу не слышно.
+3. Переведённые слова видны и под именем друга. В чате маленький значок показывает, с какого языка переведено сообщение, а щелчок по нему открывает оригинал.
+
+<img src="img/chat-ru.jpg" width="640" alt="Чат в TOLMACH: сообщения с разных языков, все показаны по-русски">
+
+Чтобы включить, нажми «Перевод» в голосовом канале и выбери свой язык. Каждый решает за себя. Работает компьютер того, кто слушает, поэтому другу, которому перевод не нужен, хватит маленькой версии.
 
 ## Какой файл скачать?
 
