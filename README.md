@@ -43,7 +43,7 @@ To turn it on, press "Translation" in the voice channel and choose your language
 3. Windows may show a blue window, "Windows protected your PC", because the program is new and has no digital signature yet. Click "More info", then "Run anyway". If a virus is named, stop there, leave your protection on and delete the file.
 
 <!-- signup -->
-**Creating an account:** for now you need an invitation from somebody who is already on TOLMACH.
+**Creating an account** takes a minute: start TOLMACH, enter your email address and type in the code you receive. If you have an invitation from a friend, you do not need an email address.
 <!-- /signup -->
 
 You need Windows 10 or 11 (64-bit), headphones and a microphone. An ordinary computer is enough for voice and messages. The translation needs a stronger one, best with a dedicated graphics card.
@@ -101,7 +101,7 @@ TOLMACH это бесплатный голосовой чат для Windows с�
 3. Windows может показать синее окно «Система Windows защитила ваш компьютер»: программа новая, и цифровой подписи у неё пока нет. Нажми «Подробнее», затем «Выполнить в любом случае». Если назван вирус, дальше не нажимай, защиту не выключай и удали файл.
 
 <!-- signup -->
-**Как завести аккаунт:** пока нужно приглашение от того, кто уже есть в TOLMACH.
+**Завести аккаунт** можно за минуту: запусти TOLMACH, введи свою почту и код из письма. Если друг прислал приглашение, почта не нужна.
 <!-- /signup -->
 
 Нужны Windows 10 или 11 (64-бит), наушники и микрофон. Для голоса и сообщений хватит обычного компьютера. Для перевода нужен посильнее, лучше с отдельной видеокартой.
